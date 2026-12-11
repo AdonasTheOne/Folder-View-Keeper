@@ -1,0 +1,21 @@
+# Folder View Keeper local state
+settings.json
+settings.json.invalid-*
+*.log
+
+# PowerShell and editor artifacts
+*.tmp
+*.bak
+*.user
+.vs/
+.vscode/
+
+# Future compiled build output
+bin/
+obj/
+artifacts/
+publish/
+
+# Windows metadata
+Thumbs.db
+Desktop.ini
